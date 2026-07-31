@@ -22,7 +22,7 @@ def retrieve_data() -> pd.DataFrame:
     script_dir = Path(__file__).parent
     global data_dir
     data_dir = script_dir.parent / "data"
-    coffee = pd.read_csv(data_dir / 'coffee_v2_cleaned.csv')
+    coffee = pd.read_csv(data_dir / 'coffee_v2.csv')
     return coffee
 
 def add_data(data: pd.DataFrame) -> None:
@@ -38,8 +38,12 @@ def add_data(data: pd.DataFrame) -> None:
         None
     '''
     coffee = retrieve_data()
+    data_ind = coffee.shape[0] + 1
     coffee = pd.concat([coffee, data], ignore_index=True)
-    coffee.to_csv(data_dir / 'coffee_v2_cleaned.csv', index=False)
+
+    coffee[['Date', 'DateRoast', 'DateOpen']] = coffee[['Date', 'DateRoast', 'DateOpen']].apply(pd.to_datetime)
+    
+    coffee.to_csv(data_dir / 'coffee_v2.csv', index=False)
 
     coffee.to_csv(data_dir / f'backup/coffee_{time.strftime("%Y-%m-%d_%H-%M-%S", time.localtime())}.csv', index=False)
     backup_dir = data_dir / 'backup'
@@ -48,7 +52,7 @@ def add_data(data: pd.DataFrame) -> None:
         file.unlink()
     
     conn = sqlite3.connect(script_dir.parent / "database.db")
-    data.to_sql("coffee", conn, if_exists="append", index=False)
+    coffee[data_ind:].to_sql("coffee", conn, if_exists="append", index=False)
     print("Latest coffee records...")
     cur = conn.cursor()
     cur.execute("SELECT * FROM coffee ORDER BY Date DESC LIMIT 3")
@@ -61,24 +65,25 @@ def add_data(data: pd.DataFrame) -> None:
 def main():
     new_data = pd.DataFrame(
         {
-            'Date': '2026-07-21',
+            'Date': '2026-07-31',
             'Method': 'Filter',
-            'Temperature': 16,
-            'Humidity': 15,
+            'Temperature': 10,
+            'Humidity': 45,
             'Origin': 'Ethiopia',
-            'Elevation': 2050,
-            'Region': 'Guji',
+            'Elevation': 5000,
+            'Region': 'Yemen',
             'Process': 'Natural',
-            'Varietal': 'Heirloom',
-            'DateRoast': '2026-06-11',
-            'DateOpen': '2026-07-18',
+            'Varietal': 'Mocha',
+            'Roast': 'Light',
+            'DateRoast': '2026-07-16',
+            'DateOpen': '2026-07-30',
             'Size': 53,
             'Grind': 16.5,
-            'WaterTemp': 98,
-            'Time': 180,
+            'WaterTemp': 95,
+            'Time': 160,
             'Output': 300,
             'Note': '',
-            'Score': 5
+            'Score': 4
         },
         index=[0]
         )
