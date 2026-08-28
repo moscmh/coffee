@@ -5,7 +5,8 @@ Date,Method,Temperature,Humidity,Origin,Elevation,Region,Process,Varietal,Roast,
 2026-07-21,Filter,14,30,Ethiopia,6000,Guji,Natural,Heirloom,light,2026-06-11,2026-07-18,53,16.4,96,180,300,,4
 2026-07-21,Filter,16,15,Ethiopia,6000,Guji,Natural,Heirloom,light,2026-06-11,2026-07-18,53,16.5,98,180,300,,5
 2026-07-30,Filter,10,45,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,53,16.5,95,180,300,,5
-2026-07-30,Filter,10,45,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,53,16.5,95,180,300,,5
-2026-07-30,Filter,10,45,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,53,16.5,95,180,300,,5
-2026-07-30,Filter,10,45,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,53,16.5,95,180,300,,5
-2026-07-30,Filter,10,45,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,53,16.5,95,180,300,,5
+2026-07-31,Filter,10,45,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,53,16.5,95,160,300,,4
+2026-08-18,Filter,14,85,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,54,16.5,95,165,300,,4
+2026-08-03,Filter,7,79,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,53,16.5,98,180,303,,5
+2026-08-07,Filter,14,95,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,53,16.7,95,170,305,,4
+2026-08-21,Filter,16,80,Ethiopia,5000,Yemen,Natural,Mocha,Light,2026-07-16,2026-07-30,54,16.5,95,150,300,,4

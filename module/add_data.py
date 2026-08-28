@@ -1,7 +1,6 @@
 # Add new coffee data to the dataset
 from pathlib import Path
 import time
-from pathlib import Path
 import pandas as pd
 import numpy as np
 import sqlite3
@@ -38,7 +37,7 @@ def add_data(data: pd.DataFrame) -> None:
         None
     '''
     coffee = retrieve_data()
-    data_ind = coffee.shape[0] + 1
+    data_ind = coffee.shape[0]
     coffee = pd.concat([coffee, data], ignore_index=True)
 
     coffee[['Date', 'DateRoast', 'DateOpen']] = coffee[['Date', 'DateRoast', 'DateOpen']].apply(pd.to_datetime)
@@ -50,6 +49,8 @@ def add_data(data: pd.DataFrame) -> None:
     backup_files = sorted(backup_dir.glob('*.csv'))
     for file in backup_files[:-10]:
         file.unlink()
+
+    print(coffee[data_ind:])
     
     conn = sqlite3.connect(script_dir.parent / "database.db")
     coffee[data_ind:].to_sql("coffee", conn, if_exists="append", index=False)
@@ -65,10 +66,10 @@ def add_data(data: pd.DataFrame) -> None:
 def main():
     new_data = pd.DataFrame(
         {
-            'Date': '2026-07-31',
+            'Date': '2026-08-27',
             'Method': 'Filter',
-            'Temperature': 10,
-            'Humidity': 45,
+            'Temperature': 16,
+            'Humidity': 65,
             'Origin': 'Ethiopia',
             'Elevation': 5000,
             'Region': 'Yemen',
@@ -77,10 +78,10 @@ def main():
             'Roast': 'Light',
             'DateRoast': '2026-07-16',
             'DateOpen': '2026-07-30',
-            'Size': 53,
+            'Size': 54,
             'Grind': 16.5,
             'WaterTemp': 95,
-            'Time': 160,
+            'Time': 165,
             'Output': 300,
             'Note': '',
             'Score': 4
