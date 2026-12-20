@@ -66,25 +66,25 @@ def add_data(data: pd.DataFrame) -> None:
 def main():
     new_data = pd.DataFrame(
         {
-            'Date': '2026-09-16',
+            'Date': '2026-12-19',
             'Method': 'Filter',
-            'Temperature': 19,
-            'Humidity': 74,
-            'Origin': 'Colombia',
-            'Elevation': 1750,
-            'Region': 'Popayan',
-            'Process': 'Washed',
-            'Varietal': 'Caturra',
-            'Roast': 'Medium',
-            'DateRoast': '2026-08-21',
-            'DateOpen': '2026-09-01',
-            'Size': 54,
+            'Temperature': 32,
+            'Humidity': 45,
+            'Origin': 'El Salvador',
+            'Elevation': 2000,
+            'Region': 'Finca Los Naranjos',
+            'Process': 'Natural',
+            'Varietal': '',
+            'Roast': 'Light',
+            'DateRoast': '2026-11-24',
+            'DateOpen': '2026-12-02',
+            'Size': 52,
             'Grind': 16,
-            'WaterTemp': 95,
-            'Time': 160,
+            'WaterTemp': 90,
+            'Time': 135,
             'Output': 240,
             'Note': '',
-            'Score': 5
+            'Score': 4
         },
         index=[0]
         )

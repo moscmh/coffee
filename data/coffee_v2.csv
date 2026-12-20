@@ -17,3 +17,5 @@ Date,Method,Temperature,Humidity,Origin,Elevation,Region,Process,Varietal,Roast,
 2026-09-11,Filter,18,65,Colombia,1750,Popayan,Washed,Caturra,Medium,2026-08-21,2026-09-01,54,16.0,95,165,295,,4
 2026-09-15,Filter,15,76,Colombia,1750,Popayan,Washed,Caturra,Medium,2026-08-21,2026-09-01,54,16.0,95,129,241,,5
 2026-09-16,Filter,19,74,Colombia,1750,Popayan,Washed,Caturra,Medium,2026-08-21,2026-09-01,54,16.0,95,160,240,,5
+2026-09-24,Filter,22,45,Costa Rica,1800,Brunca,Natural,Java,Light,2026-07-01,2026-08-15,54,16.0,98,160,240,,5
+2026-12-19,Filter,32,45,El Salvador,2000,Finca Los Naranjos,Natural,,Light,2026-11-24,2026-12-02,52,16.0,90,135,240,,4
